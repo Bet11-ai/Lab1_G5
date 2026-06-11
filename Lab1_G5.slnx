@@ -1,6 +1,6 @@
 <Solution>
-  <Project Path="../Lab1_5.Utilitarios/Lab1_G5.Utilitarios.csproj" Id="6853d930-8a15-4640-8637-68f9052bd06e" />
-  <Project Path="../Lab1_G5.Dominio/Lab1_G5.Dominio.csproj" Id="90b9b346-3eac-4656-a58c-9c104282ebbf" />
-  <Project Path="../Lab1_G5.LogicaNegocio/Lab1_G5.LogicaNegocio.csproj" Id="d90ce031-fca0-4426-bfee-4509e0760816" />
+  <Project Path="./Lab1_5.Utilitarios/Lab1_G5.Utilitarios.csproj" Id="6853d930-8a15-4640-8637-68f9052bd06e" />
+  <Project Path="./Lab1_G5.Dominio/Lab1_G5.Dominio.csproj" Id="90b9b346-3eac-4656-a58c-9c104282ebbf" />
+  <Project Path="./Lab1_G5.LogicaNegocio/Lab1_G5.LogicaNegocio.csproj" Id="d90ce031-fca0-4426-bfee-4509e0760816" />
   <Project Path="Lab1_G5.accesoDatos.csproj" />
 </Solution>
