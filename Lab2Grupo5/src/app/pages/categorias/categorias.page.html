@@ -1,0 +1,45 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Categorías</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <h2>Registrar categoría</h2>
+
+  <form [formGroup]="formulario" (ngSubmit)="guardarCategoria()">
+
+    <ion-item>
+      <ion-label position="stacked">Nombre de categoría</ion-label>
+      <ion-input formControlName="nombreCategoria"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label>Activo</ion-label>
+      <ion-toggle formControlName="activo"></ion-toggle>
+    </ion-item>
+
+    <ion-button expand="block" type="submit" [disabled]="formulario.invalid">
+      Guardar
+    </ion-button>
+
+  </form>
+
+  <h2>Listado de categorías</h2>
+
+  <ion-text color="medium" *ngIf="categorias.length === 0">
+    <p>No hay categorías registradas.</p>
+  </ion-text>
+
+  <ion-list>
+    <ion-item *ngFor="let categoria of categorias">
+      <ion-label>
+        <h3>{{ categoria.nombreCategoria }}</h3>
+        <p>ID: {{ categoria.categoriaId }}</p>
+        <p>Activo: {{ categoria.activo }}</p>
+      </ion-label>
+    </ion-item>
+  </ion-list>
+
+</ion-content>

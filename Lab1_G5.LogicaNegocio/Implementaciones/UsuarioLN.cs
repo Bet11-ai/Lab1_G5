@@ -6,10 +6,11 @@ using Lab1_G5.Utilitarios;
 using Microsoft.Extensions.Logging;
 using System;
 using System.Collections.Generic;
+using Lab1_G5.Dominio.InterfazLN;
 
 namespace Lab1_G5.LogicaNegocio.Implementaciones
 {
-    public class UsuarioLN
+    public class UsuarioLN : IUsuarioLN
     {
         private IUnidadTrabajoEF _unidadDeTrabajo { get; set; }
 

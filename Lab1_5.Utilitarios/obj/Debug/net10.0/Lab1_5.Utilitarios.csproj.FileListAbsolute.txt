@@ -1,0 +1,11 @@
+C:\Users\betsi\source\repos\Lab1_5.Utilitarios\bin\Debug\net10.0\Lab1_5.Utilitarios.deps.json
+C:\Users\betsi\source\repos\Lab1_5.Utilitarios\bin\Debug\net10.0\Lab1_5.Utilitarios.dll
+C:\Users\betsi\source\repos\Lab1_5.Utilitarios\bin\Debug\net10.0\Lab1_5.Utilitarios.pdb
+C:\Users\betsi\source\repos\Lab1_5.Utilitarios\obj\Debug\net10.0\Lab1_5.Utilitarios.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\betsi\source\repos\Lab1_5.Utilitarios\obj\Debug\net10.0\Lab1_5.Utilitarios.AssemblyInfoInputs.cache
+C:\Users\betsi\source\repos\Lab1_5.Utilitarios\obj\Debug\net10.0\Lab1_5.Utilitarios.AssemblyInfo.cs
+C:\Users\betsi\source\repos\Lab1_5.Utilitarios\obj\Debug\net10.0\Lab1_5.Utilitarios.csproj.CoreCompileInputs.cache
+C:\Users\betsi\source\repos\Lab1_5.Utilitarios\obj\Debug\net10.0\Lab1_5.Utilitarios.dll
+C:\Users\betsi\source\repos\Lab1_5.Utilitarios\obj\Debug\net10.0\refint\Lab1_5.Utilitarios.dll
+C:\Users\betsi\source\repos\Lab1_5.Utilitarios\obj\Debug\net10.0\Lab1_5.Utilitarios.pdb
+C:\Users\betsi\source\repos\Lab1_5.Utilitarios\obj\Debug\net10.0\ref\Lab1_5.Utilitarios.dll

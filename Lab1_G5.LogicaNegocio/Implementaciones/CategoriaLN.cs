@@ -1,5 +1,4 @@
-﻿using AutoMapper;
-
+﻿
 using Lab1_G5.Dominio.EntidadesTipadas;
 using Lab1_G5.Dominio.Entidades;
 using Lab1_G5.Dominio.InterfazAD;
@@ -10,12 +9,11 @@ using System.Collections.Generic;
 using System.Reflection;
 using System.Text;
 using Lab1_G5.Utilitarios;
+using AutoMapper;
 
 namespace Lab1_G5.LogicaNegocio.Implementaciones
 {
     public class CategoriaLN : ICategoriaLN
-
-
     {
         private IUnidadTrabajoEF _unidadDeTrabajo { get; set; }
 
@@ -28,10 +26,6 @@ namespace Lab1_G5.LogicaNegocio.Implementaciones
             _unidadDeTrabajo = unidadTrabajo;
             _logger = logger;
             _mapper = mapper;
-        }
-
-        public CategoriaLN()
-        {
         }
 
         public Respuesta<int> Insertar(TCategorium Categoria)

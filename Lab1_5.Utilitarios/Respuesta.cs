@@ -5,7 +5,7 @@ using System.Text;
 
 namespace Lab1_G5.Utilitarios
 {
-    public class Respuesta<T>
+    public partial class Respuesta<T>
     {
 
         public bool blnIndicadorTransaccion { get; set; } = true;

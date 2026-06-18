@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Lab1_5.Utilitarios\Lab1_G5.Utilitarios.csproj" />
+    <ProjectReference Include="..\Lab1_G5.accesoDatos\Lab1_G5.accesoDatos.csproj" />
+    <ProjectReference Include="..\Lab1_G5.Dominio\Lab1_G5.Dominio.csproj" />
+    <ProjectReference Include="..\Lab1_G5.LogicaNegocio\Lab1_G5.LogicaNegocio.csproj" />
+  </ItemGroup>
+
+</Project>

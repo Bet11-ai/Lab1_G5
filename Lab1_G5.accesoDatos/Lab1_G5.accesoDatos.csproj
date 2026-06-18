@@ -18,8 +18,8 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\Lab1_5.Utilitarios\Lab1_G5.Utilitarios.csproj" />
     <ProjectReference Include="..\Lab1_G5.Dominio\Lab1_G5.Dominio.csproj" />
-    <ProjectReference Include="Lab1_5.Utilitarios\Lab1_G5.Utilitarios.csproj" />
   </ItemGroup>
 
 </Project>

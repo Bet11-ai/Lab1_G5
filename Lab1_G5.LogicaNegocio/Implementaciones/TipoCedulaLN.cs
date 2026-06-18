@@ -6,10 +6,11 @@ using Lab1_G5.Utilitarios;
 using Microsoft.Extensions.Logging;
 using System;
 using System.Collections.Generic;
+using Lab1_G5.Dominio.InterfazLN;
 
 namespace Lab1_G5.LogicaNegocio.Implementaciones
 {
-    public class TipoCedulaLN
+    public class TipoCedulaLN : ITipoCedulaLN
     {
         private IUnidadTrabajoEF _unidadDeTrabajo { get; set; }
         private ILogger<TipoCedulaLN> _logger { get; }
